@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://magedkamel001.github.io/dr-ahmed-hamza/sitemap.xml
